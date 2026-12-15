@@ -3,7 +3,7 @@
 
 package:
   name: r-visdat
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 388d46ed56e8e2b887279d72a7016906899c3ba141072d7db6429c547a0e1201
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
